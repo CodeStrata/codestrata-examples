@@ -1,0 +1,10 @@
+{
+  "content_fingerprint": "4356c055a9561b82a319315f54469330a58f1fff82d92af49774800b2a7a59b4",
+  "export_name": "codestrata-examples",
+  "extraction_tooling_version": "1.0.0",
+  "file_count": 21,
+  "generated_at": "2026-08-11T02:37:09Z",
+  "manifest_version": 2,
+  "mode": "first_time",
+  "source_commit": "15fcc99cb6edaf7c1c5bf5b7f36a343aefdcbd8e"
+}
